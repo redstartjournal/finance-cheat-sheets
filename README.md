@@ -24,6 +24,8 @@ than one category sits in the folder of the first one. A category that says "Nex
 
 ### ★ Featured
 
+Good first reads. Each one also sits in its own category below.
+
 - [Top 6 Fees That Eat Returns](sheets/fees-and-costs/top-6-fees-that-eat-returns.md): Six costs that quietly shrink what you keep: fund fees, commissions, currency exchange, the spread, account fees and trade taxes.
 - [What Is an ETF?](sheets/funds-and-etfs/what-is-an-etf.md): A fund you buy like a share. €100 in a world ETF, opened up: 1,249 firms, but €28 of it sits in just 10.
 - [Where Your €1,000 Goes](sheets/fees-and-costs/where-your-1000-euros-goes.md): Buying a US share from an account in your own currency: the fees your €1,000 meets on the way, step by step.
