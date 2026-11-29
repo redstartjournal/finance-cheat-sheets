@@ -35,7 +35,7 @@ redstartjournal.com · Education, not investment advice · CC BY-NC-ND 4.0
 ## Sources
 
 1. [New investment funds drive reduction in costs to investors](https://www.esma.europa.eu/press-news/esma-news/new-investment-funds-drive-reduction-costs-investors): ESMA, 3 March 2026: costs and performance are key to what retail investors get from funds; ongoing costs are charged every year. Checked 2026-10-29.
-2. [Commission Delegated Regulation (EU) 2017/565, Annex II](https://legislation.gov.uk/eur/2017/565/annexes/2020-01-31): (EU text as published, also on [EUR-Lex](https://eur-lex.europa.eu/eli/reg_del/2017/565/oj/eng)): ongoing charges are deducted from the value of the financial instrument during the investment, the reason a yearly cost compounds. Checked 2026-10-29.
+2. [Commission Delegated Regulation (EU) 2017/565, Annex II](https://legislation.gov.uk/eur/2017/565/annexes/2020-01-31): EU text as published, also on [EUR-Lex](https://eur-lex.europa.eu/eli/reg_del/2017/565/oj/eng): ongoing charges are deducted from the value of the financial instrument during the investment, the reason a yearly cost compounds. Checked 2026-10-29.
 
 ---
 
