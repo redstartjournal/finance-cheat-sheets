@@ -10,6 +10,9 @@ body:
   - type: textarea
     id: who
     attributes: { label: "Who does it help, and why?", description: "For example: people buying their first ETF in Europe" }
+  - type: input
+    id: category
+    attributes: { label: Which category?, description: "For example: Funds & ETFs, Taxes in Europe or Scams & Traps (the list is in the README)" }
   - type: textarea
     id: sources
     attributes: { label: Sources you would use }
